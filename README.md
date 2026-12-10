@@ -80,7 +80,7 @@ Compared with the earlier community work on 53xd readers, this adds:
 Clone this repo, and next to it goodix-fp-dump (needed only for step 3):
 
 ```sh
-git clone https://github.com/<you>/goodix-532d-linux.git
+git clone https://github.com/harrytwigg/goodix-532d-linux.git
 git clone --recurse-submodules https://github.com/goodix-fp-linux-dev/goodix-fp-dump.git
 cd goodix-532d-linux
 ```
