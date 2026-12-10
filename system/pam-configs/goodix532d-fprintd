@@ -1,0 +1,7 @@
+Name: Fingerprint authentication (Goodix 532d: 5 tries, 20 s)
+Default: no
+Priority: 260
+Conflicts: fprint fprintd
+Auth-Type: Primary
+Auth:
+	[success=end default=ignore]	pam_fprintd.so max-tries=5 timeout=20

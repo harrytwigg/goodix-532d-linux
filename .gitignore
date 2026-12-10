@@ -1,0 +1,10 @@
+# build output
+*.o
+*.so
+__pycache__/
+# never commit fingerprint data
+*.pgm
+*.png
+*.print
+enrolled.print
+*.log
